@@ -203,8 +203,3 @@ python manage.py createsuperuser
 - A new member registration automatically assigns the `USER` role.
 - Librarian accounts are created through the Django Admin Panel.
 - This project was developed as a backend internship project.
-
-## Running the Project
-
-The project runs locally using Django's development server.
-Each user must configure their own local database and accounts.
